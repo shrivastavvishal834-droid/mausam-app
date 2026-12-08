@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>India Weather</h1>
+    <p>India ke shehron ka mausam</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <h2>Shehar ka weather dekhein</h2>
+
+      <form id="searchForm">
+        <input
+          id="cityInput"
+          type="text"
+          placeholder="Shehar ka naam, jaise Lucknow"
+          required
+        >
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="popular-section">
+      <h2>Popular Cities</h2>
+
+      <button class="city-button" data-city="Delhi">Delhi</button>
+      <button class="city-button" data-city="Mumbai">Mumbai</button>
+      <button class="city-button" data-city="Lucknow">Lucknow</button>
+      <button class="city-button" data-city="Jaipur">Jaipur</button>
+      <button class="city-button" data-city="Kolkata">Kolkata</button>
+      <button class="city-button" data-city="Chennai">Chennai</button>
+    </section>
+
+    <p id="message"></p>
+
+    <section id="weatherCard" class="weather-card">
+      <h2 id="cityName">Delhi</h2>
+      <p id="condition">Weather condition</p>
+      <p id="temperature">--°C</p>
+      <p>Humidity: <span id="humidity">--%</span></p>
+      <p>Wind: <span id="wind">-- km/h</span></p>
+      <p>Feels like: <span id="feelsLike">--°C</span></p>
+    </section>
+  </main>
+
+  <footer>
+  <p>Weather data by Open-Meteo</p>
+  <p>Made by Vishal Shrivastav</p>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
